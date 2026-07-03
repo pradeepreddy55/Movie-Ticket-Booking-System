@@ -1,0 +1,17 @@
+=====================================
+         MOVIE TICKET
+=====================================
+
+Booking ID      : 0
+Customer Name   : hari
+Movie Name      : kgf
+Theatre Name    : inox
+Show Time       : 6 PM
+Seat Type       : Regular
+Tickets         : 2
+Total Amount    : ₹400.0
+Payment Status  : SUCCESS
+
+=====================================
+      Enjoy Your Movie!
+=====================================
